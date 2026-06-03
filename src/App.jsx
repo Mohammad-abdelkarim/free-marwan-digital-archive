@@ -317,7 +317,7 @@ function Contact({ isArabic }) {
         </p>
       </div>
 
-      <a href="mailto:contact@example.com" className="primary-btn dark">
+      <a href="mailto:mohammadabdelkarim01@gmail.com" className="primary-btn dark">
         {isArabic ? "تواصل معنا" : "Contact us"}
       </a>
     </section>
